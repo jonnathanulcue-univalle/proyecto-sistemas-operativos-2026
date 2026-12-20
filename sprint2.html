@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprint 2 - Servicios | Sistemas Operativos</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    .card { border: 1px solid #d0d7de; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+    img { max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #e5e7eb; }
+    code, pre { background: #f6f8fa; padding: 0.2rem 0.4rem; border-radius: 4px; }
+    pre { padding: 0.8rem; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>Sprint 2 - Servicios</h1>
+  <p>
+    Repositorio:
+    <a href="https://github.com/jonnathanulcue-univalle/proyecto-sistemas-operativos-2026">
+      jonnathanulcue-univalle/proyecto-sistemas-operativos-2026
+    </a>
+  </p>
+
+  <section class="card">
+    <h2>Scripts del Sprint 2</h2>
+    <ul>
+      <li><a href="sprint2/scripts/script-consola.sh">Script de consola (<code>script-consola.sh</code>)</a></li>
+      <li><a href="sprint2/scripts/script-grafico.sh">Script gráfico (<code>script-grafico.sh</code>)</a></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Video (4 minutos)</h2>
+    <p>Reemplaza este enlace por la URL de tu video: <a href="#">Ver video del Sprint 2</a></p>
+  </section>
+
+  <section class="card">
+    <h2>Evidencias y comandos</h2>
+
+    <h3>1. Usuarios, grupo y permisos (/srv/proyecto)</h3>
+    <pre><code>sudo chown -R :proyecto /srv/proyecto && sudo chmod -R 2770 /srv/proyecto</code></pre>
+    <img src="chwn%20chmod%20:srv:proyecto.png" alt="Permisos en /srv/proyecto" />
+
+    <h3>2. sudo permitido y sudo negado</h3>
+    <img src="sudo%20permitido%20sudo%20negado.png" alt="Pruebas de sudo" />
+
+    <h3>3. Firewall y servidor HTTP (puerto 8080)</h3>
+    <img src="estado%20de%20firewwal.png" alt="Estado de firewall" />
+    <img src="firewall%20http.png" alt="Configuración firewall HTTP" />
+    <img src="firewall%20http%20con%20curl.png" alt="Prueba curl HTTP" />
+
+    <h3>4. Llave SSH y actualización</h3>
+    <img src="actualizacion%20y%20configuracion%20ssh....png" alt="Actualización y SSH" />
+    <img src="acceso%20ssh%20por%20llave%20.png" alt="Acceso SSH por llave" />
+
+    <h3>5. Procesos</h3>
+    <img src="procesoss.png" alt="Procesos en Linux" />
+  </section>
+</body>
+</html>
